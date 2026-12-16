@@ -4,15 +4,25 @@ export class  Country {
     code: string;
     population: number;
     region: string;
-    capital: string;
+    sub_region: string;
+    capitals: string;
+    top_level_domain: string;
+    currencies: string;
+    languages: string;
+    border_countries: string;
 
-    constructor(flag: string, name:string, code:string, population:number, region:string, capital:string){
+    constructor(flag: string, name:string, code:string, population:number, region:string, sub_region:string, capitals:string, top_level_domain:string, currencies:string, languages:string, border_countries:string){
         this.flag = flag,
         this.name = name,
         this.code = code,
         this.population = population,
         this.region = region;
-        this.capital =capital
+        this.sub_region = sub_region
+        this.capitals = capitals
+        this.top_level_domain = top_level_domain,
+        this.currencies = currencies,
+        this.languages = languages,
+        this.border_countries = border_countries; 
     }
 
     displayCountry(country:Country): void{
@@ -20,7 +30,7 @@ export class  Country {
             throw new Error("Country doesnot exist")
         }
         else{
-            console.log(`${country.flag}, ${country.name},  ${country.population}, , ${country.region}, ${country.capital}`);
+            console.log(`${country.flag}, ${country.name},  ${country.code},  ${country.population}, , ${country.region}, ${country.capitals}`);
         }
     }
 }
