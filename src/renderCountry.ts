@@ -43,5 +43,4 @@ export function renderCountry(country: Country){
     cCard.append(cImg, cInfo);
 
     return cCard;
-
 }
