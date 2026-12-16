@@ -5,7 +5,8 @@ export function renderCountry(country: Country){
     cCard.className = "cards";
 
     const cImg = document.createElement("img");
-    cImg.src = "";
+    cImg.className = "flag";
+    cImg.src = country.flag;
     cImg.alt= `${country.name} flag`;
 
     const cInfo = document.createElement("div");
@@ -35,8 +36,7 @@ export function renderCountry(country: Country){
     cTC.className = "cap";
     cTC.textContent = "Capital: ";
     const cC = document.createElement("span");
-    cC.className = "capital";
-    cC.textContent = country.capital;
+    cC.textContent = country.capitals || "N/A";
     cTC.append(cC)
 
     cInfo.append(cN, cTP, cTR, cTC);
