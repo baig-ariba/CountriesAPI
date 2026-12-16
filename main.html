@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="./dist/main.js" defer></script>
+    <title>Countries and their information</title>
+  </head>
+  <body>
+    <div class="mainHeading">
+      <h1>Where in the world?</h1>
+      <button class="lightMode">Light Mode</button>
+    </div>
+    <div class="SearchFilter">
+        <input type="text" placeholder="Search for a country...">
+        <select id="filterByRegion" name="filterByRegion" >
+            <option value="filterLabel" disabled selected>Filter by Region</option>
+            <option value="Africa">Africa</option>
+            <option value="America">America</option>
+            <option value="Asia">Asia</option>
+            <option value="Europe">Europe</option>
+            <option value="Oceania">Oceania</option>
+        </select>
+    </div>
+    <div class="cardList">
+    </div>
+  </body>
+</html>
