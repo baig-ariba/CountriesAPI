@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <script type="module" src="../dist/main.js" defer></script>
+    <script type="module" src="./dist/main.js" defer></script>
     <title>Countries and their information</title>
   </head>
   <body>
@@ -13,7 +13,7 @@
       <button class="lightMode">Light Mode</button>
     </div>
     <div class="SearchFilter">
-        <input type="text" placeholder="Search for a country...">
+        <input type="text" id="searchByName" placeholder="&#128269; Search for a country...">
         <select id="filterByRegion" name="filterByRegion" >
             <option value="filterLabel" disabled selected>Filter by Region</option>
             <option value="Africa">Africa</option>
@@ -24,6 +24,8 @@
         </select>
     </div>
     <div class="cardList">
+    </div>
+    <div class="individualPage">
     </div>
   </body>
 </html>
